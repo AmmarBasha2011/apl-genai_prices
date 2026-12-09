@@ -1,20 +1,20 @@
 {
-  "name": "genai_prices",
-  "package": "genai-prices",
-  "version": "1.0.0",
-  "title": "مكتبة genai_prices — مكتبة genai_prices للغة APL للغة APL",
-  "description": "مكتبة genai_prices للغة APL. كلمات عربية للغة APL تلف حزمة genai_prices.",
-  "entry": "genai_prices_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "genai-prices"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "genai_prices"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-genai_prices"
+ "name": "genai_prices",
+ "package": "genai-prices",
+ "version": "1.0.0",
+ "title": "مكتبة genai_prices للغة APL",
+ "description": "مكتبة genai_prices للغة APL. كلمات عربية للغة APL تلف حزمة genai_prices.",
+ "entry": "genai_prices_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "genai-prices"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "genai_prices"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-genai_prices"
 }
